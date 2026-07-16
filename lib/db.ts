@@ -1,5 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
-import { INITIAL_ARTICLES } from "../src/mockData";
+import { INITIAL_ARTICLES } from "../lib/mockData";
 
 export function getSupabaseClient() {
   const supabaseUrl = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || "";

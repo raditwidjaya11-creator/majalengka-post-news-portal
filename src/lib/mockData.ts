@@ -1,4 +1,4 @@
-import { Article, ArticleStatus, Comment, AdBanner, MediaItem, InternalNotification, Poll } from "./types";
+import { INITIAL_ARTICLES } from "../lib/mockData";
 
 export const CATEGORIES = [
   "Nasional", "Politik", "Pemerintahan", "Daerah", "Hukum", "Kriminal", 

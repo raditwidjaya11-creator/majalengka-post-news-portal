@@ -49,7 +49,7 @@ export function injectSEOMetadata(html: string, article: any, baseUrl: string) {
       "name": "Majalengka Post",
       "logo": {
         "@type": "ImageObject",
-        "url": `${baseUrl}/src/assets/images/majalengka_post_logo_1783851016975.jpg`
+        "url": `${baseUrl}/logo.jpg`
       }
     },
     "mainEntityOfPage": {

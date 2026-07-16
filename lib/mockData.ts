@@ -1,6 +1,12 @@
-import { INITIAL_ARTICLES } from "./mockData";
 import { ArticleStatus } from "../src/types";
-
+import type {
+  Article,
+  AdBanner,
+  MediaItem,
+  InternalNotification,
+  Poll,
+} from "../src/types";
+import type { NewsComment } from "../src/types";
 export const CATEGORIES = [
   "Nasional", "Politik", "Pemerintahan", "Daerah", "Hukum", "Kriminal", 
   "Ekonomi", "Bisnis", "Properti", "Infrastruktur", "Investasi", "UMKM", 
@@ -279,7 +285,7 @@ export const INITIAL_ARTICLES: Article[] = [
   }
 ];
 
-export const INITIAL_COMMENTS: Comment[] = [
+export const INITIAL_COMMENTS: NewsComment[] = [
   {
     id: "comm-1",
     articleId: "art-1",

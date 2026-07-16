@@ -148,4 +148,16 @@ export interface ValasRate {
   rate: string;
   change: string;
 }
-
+export interface NewsComment {
+  id: string;
+  articleId: string;
+  user: string;
+  avatar: string;
+  content: string;
+  timestamp: string;
+  likes: number;
+  reported: boolean;
+  sentiment: "positive" | "neutral" | "negative";
+  isModerated: boolean;
+  replies: NewsComment[];
+}

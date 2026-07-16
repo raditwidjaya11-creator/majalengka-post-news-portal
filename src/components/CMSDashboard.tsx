@@ -7,7 +7,7 @@ import {
   Briefcase, Activity, Calendar, ShieldCheck, ChevronRight, Upload
 } from "lucide-react";
 import { Article, ArticleStatus, UserRole, MediaItem, AdBanner, InternalNotification, AuditLog, ValasRate } from "../types";
-import { CATEGORIES, REALTIME_ANALYTICS } from "../../lib/mockData";
+import { CATEGORIES, REALTIME_ANALYTICS } from "../../api/lib/mockData";
 import TiptapWordEditor from "./TiptapWordEditor";
 import ArticlePreviewModal from "./ArticlePreviewModal";
 import HorizontalBannerManager from "./HorizontalBannerManager";

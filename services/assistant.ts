@@ -1,4 +1,4 @@
-import { generateContentWithFallback, getGeminiClient } from "../lib/gemini";
+import { generateContentWithFallback, getGeminiClient } from "../api/lib/gemini";
 
 export async function runAssistantCommand(action: string, text: string, options?: any) {
   if (!text) {

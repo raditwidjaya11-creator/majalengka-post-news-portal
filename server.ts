@@ -3,7 +3,7 @@ import express from "express";
 import path from "path";
 import fs from "fs";
 import { createServer as createViteServer } from "vite";
-import { fetchArticles } from "./lib/db";
+import { fetchArticles } from "./api/lib/db";
 import { runAssistantCommand } from "./services/assistant";
 import { moderateComment } from "./services/moderate";
 import { generateNewsDigest } from "./services/newsDigest";

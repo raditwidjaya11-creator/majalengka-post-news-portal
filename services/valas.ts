@@ -1,4 +1,4 @@
-import { getSupabaseClient } from "../lib/db";
+import { getSupabaseClient } from "../api/lib/db";
 
 function formatIndonesianNumber(num: number, decimals: number = 2): string {
   try {

@@ -1,5 +1,5 @@
-import { fetchArticles } from "../lib/db";
-import { generateContentWithFallback, getGeminiClient } from "../lib/gemini";
+import { fetchArticles } from "../api/lib/db";
+import { generateContentWithFallback, getGeminiClient } from "../api/lib/gemini";
 
 export async function generateNewsDigest() {
   const articles = await fetchArticles();

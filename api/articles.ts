@@ -1,4 +1,4 @@
-import { fetchArticles } from "../lib/db";
+import { fetchArticles } from "./lib/db";
 
 export default async function handler(req: any, res: any) {
   console.log("[API LOG] GET /api/articles called");

@@ -13,7 +13,7 @@ import {
   INITIAL_NOTIFICATIONS, 
   INITIAL_POLL,
   DEFAULT_COMPANY_PROFILES
-} from "../lib/mockData";
+} from "../api/lib/mockData";
 import CompanyProfile, { CompanyProfilePage } from "./components/CompanyProfile";
 import { Palette, Sliders, Newspaper, Eye, ShieldAlert, BookOpen, Lock, Unlock, KeyRound, Home, Video, Layers, User, Moon, Sun, Sparkles, Database, CloudLightning, CheckCircle2, AlertTriangle, RefreshCw, Copy, ExternalLink, HelpCircle } from "lucide-react";
 import { slugify } from "./utils/slugify";

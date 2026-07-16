@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { fetchArticles } from "../lib/db";
+import { fetchArticles } from "../api/lib/db";
 
 export function slugify(text: string): string {
   return text

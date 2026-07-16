@@ -1,12 +1,12 @@
-import { ArticleStatus } from "../src/types";
+import { ArticleStatus } from "../../src/types";
 import type {
   Article,
   AdBanner,
   MediaItem,
   InternalNotification,
   Poll,
-} from "../src/types";
-import type { NewsComment } from "../src/types";
+} from "../../src/types";
+import type { NewsComment } from "../../src/types";
 export const CATEGORIES = [
   "Nasional", "Politik", "Pemerintahan", "Daerah", "Hukum", "Kriminal", 
   "Ekonomi", "Bisnis", "Properti", "Infrastruktur", "Investasi", "UMKM", 

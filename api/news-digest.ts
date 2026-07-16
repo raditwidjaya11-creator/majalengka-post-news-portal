@@ -1,6 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
-import { INITIAL_ARTICLES } from "../lib/mockData";
-import { generateContentWithFallback, getGeminiClient } from "../lib/gemini";
+import { INITIAL_ARTICLES } from "./lib/mockData";
+import { generateContentWithFallback, getGeminiClient } from "./lib/gemini";
 
 // Helper function to get Supabase client
 function getSupabaseClient() {

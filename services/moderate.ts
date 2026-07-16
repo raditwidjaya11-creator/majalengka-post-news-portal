@@ -1,4 +1,4 @@
-import { generateContentWithFallback, getGeminiClient } from "../lib/gemini";
+import { generateContentWithFallback, getGeminiClient } from "../api/lib/gemini";
 
 export async function moderateComment(commentText: string) {
   if (!commentText) {

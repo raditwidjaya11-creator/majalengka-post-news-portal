@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { fetchArticles } from "../lib/db";
+import { fetchArticles } from "./lib/db";
 import { slugify, injectSEOMetadata, injectGeneralSEOMetadata } from "../services/seo";
 
 export default async function handler(req: any, res: any) {

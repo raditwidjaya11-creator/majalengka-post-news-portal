@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { Article, Comment, AdBanner, Poll, ValasRate } from "../types";
-import { CATEGORIES, SHOLAT_SCHEDULE, CURRENCY_RATES, STOCK_MARKET, INITIAL_COMMENTS } from "../lib/mockData";
+import { CATEGORIES, SHOLAT_SCHEDULE, CURRENCY_RATES, STOCK_MARKET, INITIAL_COMMENTS } from "../../lib/mockData";
 import { slugify } from "../utils/slugify";
 
 interface PublicPortalProps {

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Search, Flame, ShieldAlert, MonitorPlay, Moon, Sun, Menu, X, Radio, Newspaper, Lock, Unlock, KeyRound } from "lucide-react";
 import { motion } from "motion/react";
-import { CATEGORIES } from "../lib/mockData";
+import { CATEGORIES } from "../../lib/mockData";
 import { UserRole, ValasRate } from "../types";
 import logoImg from "../assets/images/majalengka_post_logo_1783851016975.jpg";
 

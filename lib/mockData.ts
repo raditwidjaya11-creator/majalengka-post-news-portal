@@ -1,4 +1,4 @@
-import { INITIAL_ARTICLES } from "../lib/mockData";
+import { INITIAL_ARTICLES } from "./mockData";
 
 export const CATEGORIES = [
   "Nasional", "Politik", "Pemerintahan", "Daerah", "Hukum", "Kriminal", 

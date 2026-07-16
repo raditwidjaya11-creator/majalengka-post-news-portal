@@ -1,4 +1,5 @@
 import { INITIAL_ARTICLES } from "./mockData";
+import { ArticleStatus } from "../src/types";
 
 export const CATEGORIES = [
   "Nasional", "Politik", "Pemerintahan", "Daerah", "Hukum", "Kriminal", 
